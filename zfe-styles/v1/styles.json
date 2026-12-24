@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "classic_digital",
+      "name": {
+        "en": "Classic Digital",
+        "vi": "Số cổ điển"
+      },
+      "category": "digital",
+      "background": "#0B1220",
+      "widgets": [
+        {
+          "kind": "BATTERY",
+          "x": 190,
+          "y": 105,
+          "w": 100,
+          "h": 40,
+          "color": "#7CFC9A",
+          "size": 30
+        },
+        {
+          "kind": "TIME",
+          "x": 40,
+          "y": 170,
+          "w": 400,
+          "h": 125,
+          "color": "#FFFFFF",
+          "size": 100
+        },
+        {
+          "kind": "DATE",
+          "x": 140,
+          "y": 300,
+          "w": 200,
+          "h": 50,
+          "color": "#FFB000",
+          "size": 36
+        },
+        {
+          "kind": "STEPS",
+          "x": 170,
+          "y": 360,
+          "w": 140,
+          "h": 40,
+          "color": "#9AD0FF",
+          "size": 30
+        }
+      ]
+    },
+    {
+      "id": "bold",
+      "name": {
+        "en": "Bold",
+        "vi": "Đậm"
+      },
+      "category": "digital",
+      "background": "#000000",
+      "widgets": [
+        {
+          "kind": "MONTH_DAY",
+          "x": 130,
+          "y": 95,
+          "w": 220,
+          "h": 50,
+          "color": "#9E9E9E",
+          "size": 36
+        },
+        {
+          "kind": "TIME",
+          "x": 20,
+          "y": 150,
+          "w": 440,
+          "h": 175,
+          "color": "#FFFFFF",
+          "size": 140
+        },
+        {
+          "kind": "WEEKDAY",
+          "x": 160,
+          "y": 330,
+          "w": 160,
+          "h": 50,
+          "color": "#FF3B30",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "id": "minimal",
+      "name": {
+        "en": "Minimal",
+        "vi": "Tối giản"
+      },
+      "category": "minimal",
+      "background": "#F2EFE9",
+      "widgets": [
+        {
+          "kind": "TIME",
+          "x": 60,
+          "y": 190,
+          "w": 360,
+          "h": 100,
+          "color": "#222222",
+          "size": 80
+        },
+        {
+          "kind": "MONTH_DAY",
+          "x": 150,
+          "y": 292,
+          "w": 180,
+          "h": 36,
+          "color": "#888888",
+          "size": 28
+        }
+      ]
+    },
+    {
+      "id": "analog_classic",
+      "name": {
+        "en": "Analog Classic",
+        "vi": "Kim cổ điển"
+      },
+      "category": "analog",
+      "background": "#101418",
+      "widgets": [
+        {
+          "kind": "RING",
+          "x": 20,
+          "y": 20,
+          "w": 440,
+          "h": 440,
+          "color": "#C8A96A",
+          "size": 16
+        },
+        {
+          "kind": "WEEKDAY",
+          "x": 190,
+          "y": 140,
+          "w": 100,
+          "h": 36,
+          "color": "#C8A96A",
+          "size": 28
+        },
+        {
+          "kind": "MONTH_DAY",
+          "x": 165,
+          "y": 305,
+          "w": 150,
+          "h": 36,
+          "color": "#C8A96A",
+          "size": 28
+        },
+        {
+          "kind": "ANALOG",
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 480,
+          "color": "#F5F5F5",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "id": "analog_sport",
+      "name": {
+        "en": "Analog Sport",
+        "vi": "Kim thể thao"
+      },
+      "category": "analog",
+      "background": "#0A0A0A",
+      "widgets": [
+        {
+          "kind": "RING",
+          "x": 14,
+          "y": 14,
+          "w": 452,
+          "h": 452,
+          "color": "#FF6A00",
+          "size": 32
+        },
+        {
+          "kind": "STEPS",
+          "x": 165,
+          "y": 140,
+          "w": 150,
+          "h": 40,
+          "color": "#FFFFFF",
+          "size": 30
+        },
+        {
+          "kind": "HEART",
+          "x": 180,
+          "y": 300,
+          "w": 120,
+          "h": 40,
+          "color": "#FF3B5C",
+          "size": 32
+        },
+        {
+          "kind": "ANALOG",
+          "x": 40,
+          "y": 40,
+          "w": 400,
+          "h": 400,
+          "color": "#FFFFFF",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "id": "rugged",
+      "name": {
+        "en": "Rugged Outdoor",
+        "vi": "Rugged dã ngoại"
+      },
+      "category": "rugged",
+      "background": "#1B1F14",
+      "widgets": [
+        {
+          "kind": "RING",
+          "x": 10,
+          "y": 10,
+          "w": 460,
+          "h": 460,
+          "color": "#6B7F3A",
+          "size": 40
+        },
+        {
+          "kind": "WEATHER_TEMP",
+          "x": 90,
+          "y": 110,
+          "w": 140,
+          "h": 50,
+          "color": "#F2A541",
+          "size": 40
+        },
+        {
+          "kind": "HUMIDITY",
+          "x": 250,
+          "y": 110,
+          "w": 140,
+          "h": 50,
+          "color": "#7FB3D5",
+          "size": 40
+        },
+        {
+          "kind": "TIME",
+          "x": 60,
+          "y": 170,
+          "w": 360,
+          "h": 115,
+          "color": "#E8E2C8",
+          "size": 92
+        },
+        {
+          "kind": "AIR_PRESSURE",
+          "x": 170,
+          "y": 295,
+          "w": 140,
+          "h": 45,
+          "color": "#E8E2C8",
+          "size": 34
+        },
+        {
+          "kind": "SUNRISE",
+          "x": 110,
+          "y": 355,
+          "w": 120,
+          "h": 36,
+          "color": "#F2A541",
+          "size": 26
+        },
+        {
+          "kind": "SUNSET",
+          "x": 250,
+          "y": 355,
+          "w": 120,
+          "h": 36,
+          "color": "#F28C41",
+          "size": 26
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "name": {
+        "en": "Sport",
+        "vi": "Thể thao"
+      },
+      "category": "sport",
+      "background": "#050816",
+      "widgets": [
+        {
+          "kind": "BATTERY",
+          "x": 190,
+          "y": 95,
+          "w": 100,
+          "h": 36,
+          "color": "#AAAAAA",
+          "size": 26
+        },
+        {
+          "kind": "TIME",
+          "x": 40,
+          "y": 145,
+          "w": 400,
+          "h": 110,
+          "color": "#00E5FF",
+          "size": 88
+        },
+        {
+          "kind": "HEART",
+          "x": 60,
+          "y": 275,
+          "w": 120,
+          "h": 40,
+          "color": "#FF4D6D",
+          "size": 30
+        },
+        {
+          "kind": "CALORIE",
+          "x": 180,
+          "y": 275,
+          "w": 120,
+          "h": 40,
+          "color": "#FFB000",
+          "size": 30
+        },
+        {
+          "kind": "STEPS",
+          "x": 300,
+          "y": 275,
+          "w": 120,
+          "h": 40,
+          "color": "#7CFC9A",
+          "size": 30
+        },
+        {
+          "kind": "DISTANCE",
+          "x": 160,
+          "y": 330,
+          "w": 160,
+          "h": 40,
+          "color": "#FFFFFF",
+          "size": 30
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": {
+        "en": "Health",
+        "vi": "Sức khoẻ"
+      },
+      "category": "health",
+      "background": "#14101C",
+      "widgets": [
+        {
+          "kind": "WEEKDAY",
+          "x": 190,
+          "y": 70,
+          "w": 100,
+          "h": 36,
+          "color": "#AAAAAA",
+          "size": 26
+        },
+        {
+          "kind": "TIME",
+          "x": 60,
+          "y": 115,
+          "w": 360,
+          "h": 100,
+          "color": "#FFFFFF",
+          "size": 80
+        },
+        {
+          "kind": "HEART",
+          "x": 80,
+          "y": 240,
+          "w": 150,
+          "h": 45,
+          "color": "#FF4D6D",
+          "size": 36
+        },
+        {
+          "kind": "SPO2",
+          "x": 250,
+          "y": 240,
+          "w": 150,
+          "h": 45,
+          "color": "#4DD0E1",
+          "size": 36
+        },
+        {
+          "kind": "STRESS",
+          "x": 80,
+          "y": 300,
+          "w": 150,
+          "h": 45,
+          "color": "#FFD54F",
+          "size": 36
+        },
+        {
+          "kind": "PAI",
+          "x": 250,
+          "y": 300,
+          "w": 150,
+          "h": 45,
+          "color": "#B388FF",
+          "size": 36
+        },
+        {
+          "kind": "STAND",
+          "x": 180,
+          "y": 360,
+          "w": 120,
+          "h": 36,
+          "color": "#9E9E9E",
+          "size": 26
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": {
+        "en": "Weather",
+        "vi": "Thời tiết"
+      },
+      "category": "weather",
+      "background": "#0D2236",
+      "widgets": [
+        {
+          "kind": "WEATHER_TEMP",
+          "x": 160,
+          "y": 95,
+          "w": 160,
+          "h": 65,
+          "color": "#FFD166",
+          "size": 52
+        },
+        {
+          "kind": "TIME",
+          "x": 60,
+          "y": 175,
+          "w": 360,
+          "h": 105,
+          "color": "#FFFFFF",
+          "size": 84
+        },
+        {
+          "kind": "WEATHER_HIGH_LOW",
+          "x": 165,
+          "y": 285,
+          "w": 150,
+          "h": 40,
+          "color": "#A8DADC",
+          "size": 30
+        },
+        {
+          "kind": "UVI",
+          "x": 120,
+          "y": 340,
+          "w": 90,
+          "h": 40,
+          "color": "#FF9F1C",
+          "size": 32
+        },
+        {
+          "kind": "HUMIDITY",
+          "x": 270,
+          "y": 340,
+          "w": 100,
+          "h": 40,
+          "color": "#8ECAE6",
+          "size": 30
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "name": {
+        "en": "Night Red",
+        "vi": "Đêm đỏ"
+      },
+      "category": "minimal",
+      "background": "#000000",
+      "widgets": [
+        {
+          "kind": "RING",
+          "x": 30,
+          "y": 30,
+          "w": 420,
+          "h": 420,
+          "color": "#401010",
+          "size": 12
+        },
+        {
+          "kind": "TIME",
+          "x": 40,
+          "y": 170,
+          "w": 400,
+          "h": 125,
+          "color": "#FF4545",
+          "size": 100
+        },
+        {
+          "kind": "DATE",
+          "x": 150,
+          "y": 300,
+          "w": 180,
+          "h": 40,
+          "color": "#803030",
+          "size": 30
+        }
+      ]
+    }
+  ]
+}
