@@ -27,7 +27,8 @@
   <div class="box tldr">
     <strong>In short.</strong> Your designs, photos, watch details and auth key stay on your phone. If you sign in to Zepp, your
     e-mail and password go only to Zepp and are never stored. If something goes wrong, FaceLab can send a masked issue report
-    to our Firebase project (automatic reports can be turned off in Settings). Ads (AdMob) and purchases (Google Play via
+    to our Firebase project (automatic reports can be turned off in Settings). Anonymous usage statistics (Firebase Analytics)
+    help us improve the app and can be turned off in Settings; optional push notifications use Firebase Cloud Messaging. Ads (AdMob) and purchases (Google Play via
     RevenueCat) are handled by those providers. We do not sell your data.
   </div>
 
@@ -39,7 +40,7 @@
     <li><strong>Your designs</strong>: watch face layouts, colours, widget settings and exported <code>.zpk</code> files (saved in <code>Download/FaceLab</code> when you export).</li>
     <li><strong>Background photos</strong> you pick with the Android photo picker. They are converted on the phone and only go into the watch face that you install on your own watch or export. They are never uploaded to us.</li>
     <li><strong>Watch details</strong>: the Bluetooth name and address (MAC) of the watch you choose, and its <strong>auth key</strong>. They are kept in the app's private storage, never synced or uploaded, and never written to logs in clear text.</li>
-    <li><strong>Settings</strong>: language, theme and the "Send reports automatically" switch.</li>
+    <li><strong>Settings</strong>: language, theme and the "Send reports automatically", "Usage analytics" and "Notifications" switches.</li>
     <li><strong>Debug log</strong>: a small rotating log file (about 512 KB at most) of app events such as install steps and errors. Before anything is written, auth keys, passwords, tokens and e-mail user names are removed, and MAC addresses are shortened to their last two bytes.</li>
   </ul>
   <p>Clearing the app's data or uninstalling FaceLab deletes all of the above.</p>
@@ -72,24 +73,47 @@
   longer needed and at the latest after 12 months. If uploading fails, the app offers to share the report file through
   another app of your choice instead. Turn off "Send reports automatically" to stop automatic reports and Crashlytics.</p>
 
-  <h2>6. Ads (Google AdMob)</h2>
+  <h2>6. Usage analytics (Firebase Analytics)</h2>
+  <p>To learn which features are used and where things go wrong (for example how many watch installs succeed), FaceLab sends
+  anonymous usage events to Google Analytics for Firebase: screens opened, styles and widget types chosen, export and watch
+  install steps and results (with an error code, never the error text), ad / Premium screens shown, settings changed, plus the
+  watch <em>model</em>, app language, theme and whether you have Premium. Firebase adds a random app-instance ID, device model,
+  Android and app version, and country derived from the IP address. We <strong>never</strong> send your e-mail, password,
+  auth key, watch name or Bluetooth MAC address; the app filters these out before anything is logged.</p>
+  <ul>
+    <li><strong>Settings › Usage analytics</strong> (on by default) turns this off completely.</li>
+    <li>In the EEA, the UK and Switzerland, analytics storage follows the consent you give in the UMP form (Google Consent
+    Mode); until you answer, only cookieless, non-identifying signals are sent.</li>
+    <li>Analytics data is kept for 14 months, is used only by us to improve the app and is not used for advertising.</li>
+  </ul>
+
+  <h2>7. Push notifications (Firebase Cloud Messaging)</h2>
+  <p>FaceLab can send occasional notifications about new watch face styles, tips and app news. To deliver them, Firebase Cloud
+  Messaging gives the app a random registration token and the app subscribes it to the topics "all" and your app language
+  (e.g. "lang_en"). On Android 13 and later we ask for the notification permission only after your first successful export or
+  install. Turn them off in <strong>Settings › Notifications</strong> (this unsubscribes the topics and deletes the token) or in
+  Android settings.</p>
+
+  <h2>8. Ads (Google AdMob)</h2>
   <p>The free version shows ads served by Google AdMob. AdMob may process your device's advertising ID, IP address (to estimate
   an approximate location), device information and ad interactions to show, measure and protect ads. In the EEA, the UK and
   Switzerland, the app asks for your consent with Google's User Messaging Platform (UMP) before personalised ads are used;
   you can change your choice later from the app. You can also reset or delete your advertising ID in Android settings.
   Premium users do not get ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
 
-  <h2>7. Purchases (Google Play + RevenueCat)</h2>
+  <h2>9. Purchases (Google Play + RevenueCat)</h2>
   <p>Premium is sold through Google Play Billing. We never see your payment card. We use RevenueCat to check whether you own
   Premium; RevenueCat receives a random app user ID, purchase tokens and purchase history, plus basic device data (app version,
   OS, country/store). See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 
-  <h2>8. Service providers</h2>
+  <h2>10. Service providers</h2>
   <div class="table-scroll">
   <table>
     <tr><th>Provider</th><th>What for</th><th>Data</th></tr>
     <tr><td>Zepp Health (only if you sign in)</td><td>Read your watch's auth key</td><td>Zepp e-mail, password, session (not stored)</td></tr>
     <tr><td>Google Firebase (Crashlytics, Storage, Anonymous Auth)</td><td>Crash and issue reports</td><td>See section 5</td></tr>
+    <tr><td>Google Analytics for Firebase</td><td>Anonymous usage statistics</td><td>Usage events, app-instance ID, device / app info (section 6)</td></tr>
+    <tr><td>Firebase Cloud Messaging</td><td>Push notifications</td><td>Registration token, topics (section 7)</td></tr>
     <tr><td>Google AdMob + UMP</td><td>Ads and consent</td><td>Advertising ID, IP, device info, ad interactions</td></tr>
     <tr><td>RevenueCat, Google Play Billing</td><td>Premium purchase</td><td>Random user ID, purchase history</td></tr>
     <tr><td>GitHub Pages</td><td>Download style list</td><td>IP address in server logs</td></tr>
@@ -97,22 +121,23 @@
   </div>
   <p>We do not sell personal data and do not share it for purposes other than those above. Data may be processed outside your country by these providers under their own safeguards.</p>
 
-  <h2>9. Your choices and rights</h2>
+  <h2>11. Your choices and rights</h2>
   <ul>
     <li>Turn off automatic reports and Crashlytics: Settings › Send reports automatically.</li>
+    <li>Turn off usage analytics: Settings › Usage analytics. Turn off notifications: Settings › Notifications.</li>
     <li>Manage ad consent from the app (EEA/UK/CH) and your advertising ID in Android settings, or buy Premium to remove ads.</li>
     <li>Delete local data: clear the app's storage or uninstall.</li>
     <li>Ask for a copy or deletion of reports we hold, or exercise other rights under laws such as the GDPR: e-mail
     <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>, if possible with the approximate date and phone model so we can find the report.</li>
   </ul>
 
-  <h2>10. Children</h2>
+  <h2>12. Children</h2>
   <p>FaceLab is not directed to children under 13 and we do not knowingly collect their data. If you believe a child sent us a report, contact us and we will delete it.</p>
 
-  <h2>11. Security</h2>
+  <h2>13. Security</h2>
   <p>All network traffic uses HTTPS. Secrets are masked before logging, reports are readable only by the developer account, and the auth key never leaves your phone except over Bluetooth to your own watch.</p>
 
-  <h2>12. Changes</h2>
+  <h2>14. Changes</h2>
   <p>We will update this page when the app changes how it handles data and change the date above. Significant changes will also be mentioned in the app's release notes.</p>
 
   <p class="meta" style="margin-top:32px">FaceLab is an independent app and is not affiliated with, endorsed or sponsored by Zepp Health or Amazfit.</p>
@@ -125,7 +150,8 @@
   <div class="box tldr">
     <strong>Tóm tắt.</strong> Thiết kế, ảnh, thông tin đồng hồ và auth key nằm trên điện thoại của bạn. Nếu bạn đăng nhập Zepp,
     email và mật khẩu chỉ gửi tới Zepp và không bao giờ được lưu. Khi có lỗi, FaceLab có thể gửi báo cáo lỗi đã che thông tin
-    nhạy cảm tới Firebase của chúng tôi (có thể tắt báo cáo tự động trong Cài đặt). Quảng cáo (AdMob) và mua hàng (Google Play
+    nhạy cảm tới Firebase của chúng tôi (có thể tắt báo cáo tự động trong Cài đặt). Thống kê sử dụng ẩn danh (Firebase Analytics)
+    giúp chúng tôi cải thiện app và có thể tắt trong Cài đặt; thông báo đẩy (tuỳ chọn) dùng Firebase Cloud Messaging. Quảng cáo (AdMob) và mua hàng (Google Play
     qua RevenueCat) do các bên đó xử lý. Chúng tôi không bán dữ liệu của bạn.
   </div>
   <p>FaceLab do Khang Tran (nhà phát triển cá nhân) làm. Liên hệ: <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
@@ -135,7 +161,7 @@
     <li>Thiết kế mặt đồng hồ và file <code>.zpk</code> bạn xuất (trong <code>Download/FaceLab</code>).</li>
     <li>Ảnh nền bạn chọn qua trình chọn ảnh của Android: được chuyển đổi ngay trên máy, chỉ nằm trong mặt đồng hồ bạn cài lên đồng hồ của mình hoặc xuất ra file, không tải lên cho chúng tôi.</li>
     <li>Tên Bluetooth, địa chỉ MAC và <strong>auth key</strong> của đồng hồ: lưu trong bộ nhớ riêng của app, không đồng bộ, không tải lên, không ghi rõ vào log.</li>
-    <li>Cài đặt: ngôn ngữ, giao diện, công tắc "Tự động gửi báo cáo".</li>
+    <li>Cài đặt: ngôn ngữ, giao diện, các công tắc "Tự động gửi báo cáo", "Thống kê sử dụng", "Thông báo".</li>
     <li>Nhật ký gỡ lỗi (tối đa khoảng 512 KB): auth key, mật khẩu, token và phần tên email bị xoá trước khi ghi; MAC chỉ giữ 2 byte cuối.</li>
   </ul>
   <p>Xoá dữ liệu app hoặc gỡ app sẽ xoá toàn bộ dữ liệu trên.</p>
@@ -158,19 +184,30 @@
   </ul>
   <p>Báo cáo lưu trên Firebase Storage, chỉ chúng tôi đọc được, chỉ dùng để sửa lỗi, và bị xoá khi không còn cần, chậm nhất sau 12 tháng. Tắt "Tự động gửi báo cáo" để dừng báo cáo tự động và Crashlytics.</p>
 
-  <h2>6. Quảng cáo (Google AdMob)</h2>
+  <h2>6. Thống kê sử dụng (Firebase Analytics)</h2>
+  <p>Để biết tính năng nào được dùng và chỗ nào hay lỗi (ví dụ tỉ lệ cài lên đồng hồ thành công), FaceLab gửi sự kiện sử dụng ẩn danh tới Google Analytics for Firebase: màn hình đã mở, mẫu và loại widget đã chọn, các bước và kết quả xuất file / cài lên đồng hồ (kèm mã lỗi, không bao giờ kèm nội dung lỗi), màn quảng cáo / Premium đã hiện, cài đặt đã đổi, cùng <em>đời</em> đồng hồ, ngôn ngữ app, giao diện và việc bạn có Premium hay không. Firebase thêm một mã cài đặt ngẫu nhiên, đời máy, phiên bản Android và app, và quốc gia suy ra từ địa chỉ IP. Chúng tôi <strong>không bao giờ</strong> gửi email, mật khẩu, auth key, tên đồng hồ hay địa chỉ MAC Bluetooth; app lọc bỏ chúng trước khi ghi.</p>
+  <ul>
+    <li><strong>Cài đặt › Thống kê sử dụng</strong> (mặc định bật) tắt hoàn toàn tính năng này.</li>
+    <li>Ở EEA, Anh và Thuỵ Sĩ, việc lưu dữ liệu thống kê theo lựa chọn đồng ý của bạn trong form UMP (Google Consent Mode); khi bạn chưa trả lời, chỉ gửi tín hiệu không cookie, không định danh.</li>
+    <li>Dữ liệu thống kê lưu 14 tháng, chỉ chúng tôi dùng để cải thiện app, không dùng cho quảng cáo.</li>
+  </ul>
+
+  <h2>7. Thông báo đẩy (Firebase Cloud Messaging)</h2>
+  <p>FaceLab có thể thỉnh thoảng gửi thông báo về mẫu mặt đồng hồ mới, mẹo và tin tức app. Để gửi, Firebase Cloud Messaging cấp cho app một mã đăng ký ngẫu nhiên và app đăng ký mã này vào chủ đề "all" và ngôn ngữ app của bạn (ví dụ "lang_vi"). Trên Android 13 trở lên, app chỉ xin quyền thông báo sau lần xuất file hoặc cài lên đồng hồ thành công đầu tiên. Tắt trong <strong>Cài đặt › Thông báo</strong> (huỷ đăng ký chủ đề và xoá mã) hoặc trong cài đặt Android.</p>
+
+  <h2>8. Quảng cáo (Google AdMob)</h2>
   <p>Bản miễn phí có quảng cáo của Google AdMob. AdMob có thể xử lý mã quảng cáo, địa chỉ IP (để ước lượng vị trí gần đúng), thông tin thiết bị và tương tác với quảng cáo. Ở EEA, Anh và Thuỵ Sĩ, app hỏi đồng ý qua Google UMP trước khi dùng quảng cáo cá nhân hoá. Người dùng Premium không thấy quảng cáo.</p>
 
-  <h2>7. Mua hàng (Google Play + RevenueCat)</h2>
+  <h2>9. Mua hàng (Google Play + RevenueCat)</h2>
   <p>Premium được bán qua Google Play Billing; chúng tôi không thấy thông tin thẻ. RevenueCat nhận mã người dùng ngẫu nhiên, mã giao dịch và lịch sử mua để xác nhận Premium.</p>
 
-  <h2>8. Quyền của bạn</h2>
-  <p>Tắt báo cáo tự động trong Cài đặt; quản lý đồng ý quảng cáo trong app và mã quảng cáo trong cài đặt Android; xoá dữ liệu bằng cách xoá dữ liệu app hoặc gỡ app; yêu cầu bản sao hoặc xoá báo cáo qua <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
+  <h2>10. Quyền của bạn</h2>
+  <p>Tắt báo cáo tự động, thống kê sử dụng hoặc thông báo trong Cài đặt; quản lý đồng ý quảng cáo trong app và mã quảng cáo trong cài đặt Android; xoá dữ liệu bằng cách xoá dữ liệu app hoặc gỡ app; yêu cầu bản sao hoặc xoá báo cáo qua <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
 
-  <h2>9. Trẻ em</h2>
+  <h2>11. Trẻ em</h2>
   <p>FaceLab không dành cho trẻ dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
 
-  <h2>10. Thay đổi</h2>
+  <h2>12. Thay đổi</h2>
   <p>Khi app thay đổi cách xử lý dữ liệu, chúng tôi sẽ cập nhật trang này và ngày cập nhật ở đầu trang. Bản tiếng Anh là bản chính.</p>
 
   <p class="meta" style="margin-top:32px">FaceLab là app độc lập, không liên kết, không được Zepp Health hay Amazfit bảo trợ hoặc tài trợ.</p>
