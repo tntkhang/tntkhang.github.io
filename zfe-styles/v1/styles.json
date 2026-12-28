@@ -515,6 +515,329 @@
           "size": 30
         }
       ]
+    },
+    {
+      "id": "retro_lcd",
+      "name": {
+        "en": "Retro LCD",
+        "vi": "LCD cổ điển",
+        "de": "Retro-LCD",
+        "fr": "LCD rétro",
+        "es": "LCD retro",
+        "it": "LCD retrò",
+        "pt": "LCD retrô",
+        "pl": "Retro LCD",
+        "ru": "Ретро ЖК",
+        "in": "LCD Retro"
+      },
+      "category": "digital",
+      "background": "#A9B596",
+      "frame": "LCD_PANEL",
+      "accent": "#2B2F2A",
+      "widgets": [
+        {
+          "kind": "WEEKDAY",
+          "x": 70,
+          "y": 138,
+          "w": 110,
+          "h": 45,
+          "color": "#1E2618",
+          "size": 36,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "DATE_NUMERIC",
+          "x": 250,
+          "y": 138,
+          "w": 160,
+          "h": 45,
+          "color": "#1E2618",
+          "size": 36,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "TIME",
+          "x": 55,
+          "y": 196,
+          "w": 305,
+          "h": 120,
+          "color": "#1E2618",
+          "size": 100,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "SECONDS",
+          "x": 355,
+          "y": 255,
+          "w": 70,
+          "h": 50,
+          "color": "#1E2618",
+          "size": 40,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "ICON",
+          "x": 72,
+          "y": 326,
+          "w": 30,
+          "h": 30,
+          "color": "#1E2618",
+          "size": 24,
+          "icon": "BATTERY"
+        },
+        {
+          "kind": "BATTERY",
+          "x": 104,
+          "y": 322,
+          "w": 110,
+          "h": 36,
+          "color": "#1E2618",
+          "size": 28,
+          "font": "SEGMENT7"
+        },
+        {
+          "kind": "ICON",
+          "x": 240,
+          "y": 326,
+          "w": 30,
+          "h": 30,
+          "color": "#1E2618",
+          "size": 24,
+          "icon": "STEPS"
+        },
+        {
+          "kind": "STEPS",
+          "x": 272,
+          "y": 322,
+          "w": 140,
+          "h": 36,
+          "color": "#1E2618",
+          "size": 28,
+          "font": "SEGMENT7"
+        }
+      ]
+    },
+    {
+      "id": "rugged_dual",
+      "name": {
+        "en": "Rugged Dual",
+        "vi": "Bền bỉ kim số",
+        "de": "Robust Dual",
+        "fr": "Robuste double",
+        "es": "Robusto dual",
+        "it": "Robusto duale",
+        "pt": "Robusto duplo",
+        "pl": "Wytrzymały dual",
+        "ru": "Прочный дуал",
+        "in": "Tangguh Ganda"
+      },
+      "category": "rugged",
+      "background": "#22261F",
+      "frame": "RUGGED_BEZEL",
+      "accent": "#E8742A",
+      "widgets": [
+        {
+          "kind": "ICON",
+          "x": 132,
+          "y": 146,
+          "w": 34,
+          "h": 34,
+          "color": "#FF5A5F",
+          "size": 28,
+          "icon": "HEART"
+        },
+        {
+          "kind": "HEART",
+          "x": 168,
+          "y": 144,
+          "w": 80,
+          "h": 40,
+          "color": "#E8E2C8",
+          "size": 30,
+          "font": "SEGMENT7_BOLD"
+        },
+        {
+          "kind": "ICON",
+          "x": 252,
+          "y": 146,
+          "w": 34,
+          "h": 34,
+          "color": "#E8742A",
+          "size": 28,
+          "icon": "STEPS"
+        },
+        {
+          "kind": "STEPS",
+          "x": 288,
+          "y": 144,
+          "w": 100,
+          "h": 40,
+          "color": "#E8E2C8",
+          "size": 30,
+          "font": "SEGMENT7_BOLD"
+        },
+        {
+          "kind": "TIME",
+          "x": 135,
+          "y": 272,
+          "w": 210,
+          "h": 70,
+          "color": "#B8E07A",
+          "size": 56,
+          "font": "SEGMENT7_BOLD",
+          "ghost": true
+        },
+        {
+          "kind": "ANALOG",
+          "x": 40,
+          "y": 40,
+          "w": 400,
+          "h": 400,
+          "color": "#E8E2C8",
+          "size": 40,
+          "hands": "sport"
+        }
+      ]
+    },
+    {
+      "id": "segment_digital",
+      "name": {
+        "en": "Segment Digital",
+        "vi": "Số phân đoạn",
+        "de": "Segment-Digital",
+        "fr": "Numérique à segments",
+        "es": "Digital de segmentos",
+        "it": "Digitale a segmenti",
+        "pt": "Digital de segmentos",
+        "pl": "Cyfrowy segmentowy",
+        "ru": "Сегментный цифровой",
+        "in": "Digital Segmen"
+      },
+      "category": "digital",
+      "background": "#141A22",
+      "frame": "SEGMENT_CLASSIC",
+      "accent": "#38C6F4",
+      "widgets": [
+        {
+          "kind": "WEEKDAY",
+          "x": 95,
+          "y": 112,
+          "w": 120,
+          "h": 50,
+          "color": "#38C6F4",
+          "size": 40,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "DATE_NUMERIC",
+          "x": 220,
+          "y": 112,
+          "w": 170,
+          "h": 50,
+          "color": "#E6EEF5",
+          "size": 40,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "TIME",
+          "x": 40,
+          "y": 175,
+          "w": 400,
+          "h": 130,
+          "color": "#E6EEF5",
+          "size": 110,
+          "font": "SEGMENT7",
+          "ghost": true
+        },
+        {
+          "kind": "ICON",
+          "x": 118,
+          "y": 340,
+          "w": 36,
+          "h": 36,
+          "color": "#FF5A5F",
+          "size": 30,
+          "icon": "HEART"
+        },
+        {
+          "kind": "HEART",
+          "x": 156,
+          "y": 336,
+          "w": 80,
+          "h": 44,
+          "color": "#E6EEF5",
+          "size": 34,
+          "font": "SEGMENT7"
+        },
+        {
+          "kind": "ICON",
+          "x": 246,
+          "y": 340,
+          "w": 36,
+          "h": 36,
+          "color": "#38C6F4",
+          "size": 30,
+          "icon": "BATTERY"
+        },
+        {
+          "kind": "BATTERY",
+          "x": 284,
+          "y": 336,
+          "w": 100,
+          "h": 44,
+          "color": "#E6EEF5",
+          "size": 34,
+          "font": "SEGMENT7"
+        }
+      ]
+    },
+    {
+      "id": "retro_analog",
+      "name": {
+        "en": "Retro Analog",
+        "vi": "Kim cổ điển",
+        "de": "Retro-Analog",
+        "fr": "Analogique rétro",
+        "es": "Analógico retro",
+        "it": "Analogico retrò",
+        "pt": "Analógico retrô",
+        "pl": "Retro analogowy",
+        "ru": "Ретро стрелочный",
+        "in": "Analog Retro"
+      },
+      "category": "analog",
+      "background": "#EFE6D2",
+      "frame": "RETRO_DIAL",
+      "accent": "#2A2620",
+      "widgets": [
+        {
+          "kind": "WEEKDAY",
+          "x": 317,
+          "y": 223,
+          "w": 67,
+          "h": 34,
+          "color": "#2A2620",
+          "size": 24,
+          "font": "DOT_MATRIX"
+        },
+        {
+          "kind": "ANALOG",
+          "x": 60,
+          "y": 60,
+          "w": 360,
+          "h": 360,
+          "color": "#2A2620",
+          "size": 40,
+          "hands": "dress",
+          "ticks": "minimal"
+        }
+      ]
     }
   ]
 }
