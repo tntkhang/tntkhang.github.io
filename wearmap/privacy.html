@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · WearMap</title>
+<meta name="description" content="How WearMap (Android, iPhone and Apple Watch) handles your location, navigation data, watch connection, analytics, ads and purchases.">
+<meta name="theme-color" content="#FF8A2B">
+<link rel="canonical" href="https://tntkhang.github.io/wearmap/privacy.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="privacy.html"><img src="assets/icon-192.png" alt="" width="36" height="36">WearMap</a>
+    <nav class="nav"><a href="#en">English</a><a href="#vi">Tiếng Việt</a></nav>
+  </div>
+</header>
+
+<main class="legal">
+  <h1>Privacy policy</h1>
+  <p class="meta">WearMap for Android (<code>com.github.tntkhang.mimaps.huawgt</code>), iPhone and Apple Watch (<code>com.tntkhang.weargo</code>) · Last updated: 29 December 2026</p>
+  <div class="lang"><a href="#en">English</a><a href="#vi">Tiếng Việt</a></div>
+
+  <section id="en" style="padding:0">
+  <div class="box tldr">
+    <strong>In short.</strong> WearMap uses your precise location only to navigate and to show your route and next turn on your
+    watch. We do not run a server that stores your location or trips. To draw maps and calculate routes, the app sends
+    coordinates (and, when you search, your search text) to map and routing providers listed below. The Android app also uses
+    Google Firebase (usage statistics and crash reports, which never contain street names, places, coordinates or search text) and
+    shows ads from Google AdMob. The iPhone and Apple Watch apps contain no analytics, no ads and no tracking. We do not sell your data.
+  </div>
+
+  <p>WearMap is made by Khang Tran, an individual developer ("we", "us"). This policy covers the WearMap apps for Android,
+  iPhone and Apple Watch and the WearMap watch apps that run on supported smartwatches. Contact:
+  <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
+
+  <h2>1. Location</h2>
+  <ul>
+    <li><strong>What:</strong> your precise location (GPS), speed and heading.</li>
+    <li><strong>Why:</strong> to plan a route from where you are, follow your progress, tell how far the next turn is, detect when you leave the route and reroute, and show your position on the watch map.</li>
+    <li><strong>When:</strong> while you use the app and, during an active navigation, in the background (Android shows an ongoing notification; iPhone shows the blue location indicator) so guidance continues with the screen off. The Apple Watch app reads the watch's own GPS while it navigates.</li>
+    <li><strong>Where it goes:</strong> it is processed on your phone and watch. It is not stored on our servers and is not used for advertising. Only the coordinates needed for maps and routes are sent to the providers in section 4.</li>
+  </ul>
+
+  <h2>2. Navigation notifications (Android only)</h2>
+  <p>If you choose a navigation app as the direction source, WearMap asks for <strong>notification access</strong> so it can read
+  that app's ongoing navigation notification (next turn, distance, street name, arrival time). This is processed on the phone and
+  forwarded only to your own watch. Other notifications are ignored. You can revoke notification access in Android settings at any time.</p>
+
+  <h2>3. Your watch</h2>
+  <ul>
+    <li><strong>Apple Watch:</strong> the iPhone sends the route and navigation status to the watch over Apple's WatchConnectivity.</li>
+    <li><strong>Other smartwatches (Android):</strong> directions are sent to your watch through the watch maker's companion app or connection
+    (a local connection on the phone, Bluetooth or the watch maker's SDK). The Bluetooth name of the watch you pick is kept on the phone.</li>
+    <li><strong>Watch keys:</strong> for watches that need a pairing key, the key you import stays on your phone, encrypted with the Android
+    Keystore, and is never uploaded or logged.</li>
+  </ul>
+
+  <h2>4. Map, search and routing providers</h2>
+  <p>To show maps and calculate routes, the apps contact these services over HTTPS. Like any web server they also see your IP address.</p>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Provider</th><th>Used by</th><th>What is sent</th></tr>
+    <tr><td>FOSSGIS OpenStreetMap routing servers (OSRM, Valhalla) at <code>openstreetmap.de</code></td><td>Android, iPhone, Apple Watch</td><td>Start, destination and current coordinates to calculate or recalculate a route; on Android, route points to look up speed limits</td></tr>
+    <tr><td>MapTiler</td><td>Android, iPhone</td><td>Map tile requests for the area shown; on Android, place-search text and coordinates for address lookup</td></tr>
+    <tr><td>Mapbox Directions API</td><td>iPhone</td><td>Start and destination coordinates (and your position when rerouting) to calculate the phone's route</td></tr>
+    <tr><td>Apple MapKit</td><td>iPhone, Apple Watch</td><td>Place-search text and coordinates for search and address lookup; map display on Apple Watch</td></tr>
+  </table>
+  </div>
+  <p>These providers handle the data under their own privacy policies. We do not receive or keep these requests.</p>
+
+  <h2>5. Usage statistics and crash reports (Android only)</h2>
+  <p>The Android app uses Google Firebase: <strong>Analytics</strong> (anonymous usage events such as setup steps, which watch brand
+  is selected, navigation started/ended, delivery counts and error codes), <strong>Crashlytics</strong> (crash stack traces),
+  <strong>Performance Monitoring</strong>, <strong>Remote Config</strong> (feature switches) and <strong>Cloud Messaging</strong> (a push token).
+  Firebase adds a random app-instance ID, device model, Android and app version and country derived from the IP address.
+  Our events <strong>never</strong> contain street names, addresses, places, coordinates, search text, watch names or Bluetooth addresses.
+  The data is used only to improve the app. The iPhone and Apple Watch apps contain no analytics or crash-reporting SDK.</p>
+
+  <h2>6. Ads (Android only)</h2>
+  <p>The free Android version may show ads from Google AdMob. AdMob may process your device's advertising ID, IP address (to estimate
+  an approximate location), device information and ad interactions to show, measure and protect ads. You can reset or delete your
+  advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.
+  The iPhone and Apple Watch apps show no ads and do not use the advertising identifier (IDFA).</p>
+
+  <h2>7. Purchases and gift codes</h2>
+  <p>Paid features are sold through Google Play Billing or the App Store; we never see your payment card. If you redeem a gift code,
+  the app writes the code's status, the redeem time and a device identifier (Android ID on Android, the app's identifier-for-vendor on
+  iPhone) to our Google Cloud Firestore database so the code cannot be reused on another device.</p>
+
+  <h2>8. Data on your device</h2>
+  <p>Settings, the selected watch, recent destinations and navigation cache are kept in the app's private storage. Uninstalling the app or
+  clearing its data deletes them.</p>
+
+  <h2>9. Sharing and tracking</h2>
+  <p>We do not sell personal data and do not share it for purposes other than those above. The iPhone and Apple Watch apps do not track
+  you across other companies' apps or websites. Data may be processed outside your country by the providers above under their own safeguards.</p>
+
+  <h2>10. Your choices and rights</h2>
+  <ul>
+    <li>Turn off location or notification access in system settings (navigation will stop working).</li>
+    <li>Reset your advertising ID in Android settings.</li>
+    <li>Delete local data by clearing the app's storage or uninstalling.</li>
+    <li>Ask for access to or deletion of data we hold (gift-code records, Firebase data linked to your app instance) or exercise rights under
+    laws such as the GDPR: e-mail <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</li>
+  </ul>
+
+  <h2>11. Children</h2>
+  <p>WearMap is not directed to children under 13 and we do not knowingly collect their data.</p>
+
+  <h2>12. Changes</h2>
+  <p>We will update this page when the apps change how they handle data and change the date above.</p>
+
+  <p class="meta" style="margin-top:32px">WearMap is an independent app and is not affiliated with, endorsed or sponsored by any map, navigation or smartwatch maker mentioned in the app.</p>
+  </section>
+
+  <hr style="border:0;border-top:1px solid var(--line);margin:56px 0">
+
+  <section id="vi" style="padding:0" lang="vi">
+  <h1 style="font-size:34px">Chính sách quyền riêng tư</h1>
+  <div class="box tldr">
+    <strong>Tóm tắt.</strong> WearMap chỉ dùng vị trí chính xác của bạn để dẫn đường và hiển thị tuyến, hướng rẽ kế tiếp trên đồng hồ.
+    Chúng tôi không có server lưu vị trí hay chuyến đi của bạn. Để vẽ bản đồ và tính tuyến, app gửi toạ độ (và nội dung bạn tìm kiếm) tới
+    các dịch vụ bản đồ, tìm đường liệt kê bên dưới. App Android dùng thêm Google Firebase (thống kê sử dụng và báo cáo crash, không bao giờ chứa
+    tên đường, địa danh, toạ độ hay nội dung tìm kiếm) và hiển thị quảng cáo Google AdMob. App iPhone và Apple Watch không có thống kê, không quảng cáo,
+    không theo dõi. Chúng tôi không bán dữ liệu của bạn.
+  </div>
+  <p>WearMap do Khang Tran (nhà phát triển cá nhân) làm. Chính sách này áp dụng cho WearMap trên Android, iPhone, Apple Watch và các app WearMap
+  trên đồng hồ thông minh được hỗ trợ. Liên hệ: <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
+
+  <h2>1. Vị trí</h2>
+  <ul>
+    <li><strong>Gì:</strong> vị trí chính xác (GPS), tốc độ và hướng đi.</li>
+    <li><strong>Để làm gì:</strong> tìm đường từ chỗ bạn đứng, bám theo tuyến, tính khoảng cách tới chỗ rẽ, phát hiện đi lệch và tìm lại đường, hiển thị vị trí trên bản đồ đồng hồ.</li>
+    <li><strong>Khi nào:</strong> khi bạn dùng app và, trong lúc đang dẫn đường, cả khi chạy nền (Android hiện thông báo thường trực; iPhone hiện biểu tượng định vị) để màn hình tắt vẫn dẫn đường được. App Apple Watch dùng GPS của chính đồng hồ khi dẫn đường.</li>
+    <li><strong>Đi đâu:</strong> xử lý trên điện thoại và đồng hồ, không lưu trên server của chúng tôi, không dùng cho quảng cáo. Chỉ toạ độ cần cho bản đồ và tìm đường được gửi tới các dịch vụ ở mục 4.</li>
+  </ul>
+
+  <h2>2. Thông báo dẫn đường (chỉ Android)</h2>
+  <p>Nếu bạn chọn một app dẫn đường làm nguồn chỉ đường, WearMap xin <strong>quyền truy cập thông báo</strong> để đọc thông báo dẫn đường của app đó
+  (hướng rẽ, khoảng cách, tên đường, giờ đến). Dữ liệu được xử lý trên điện thoại và chỉ chuyển tới đồng hồ của bạn; các thông báo khác bị bỏ qua.
+  Bạn có thể thu hồi quyền này trong cài đặt Android.</p>
+
+  <h2>3. Đồng hồ của bạn</h2>
+  <ul>
+    <li><strong>Apple Watch:</strong> iPhone gửi tuyến và trạng thái dẫn đường tới đồng hồ qua WatchConnectivity của Apple.</li>
+    <li><strong>Đồng hồ khác (Android):</strong> chỉ đường được gửi qua app/kết nối của hãng đồng hồ (kết nối nội bộ trên điện thoại, Bluetooth hoặc SDK của hãng). Tên Bluetooth của đồng hồ bạn chọn được lưu trên điện thoại.</li>
+    <li><strong>Khoá ghép đôi:</strong> với đồng hồ cần khoá, khoá bạn nhập nằm trên điện thoại, mã hoá bằng Android Keystore, không bao giờ tải lên hay ghi log.</li>
+  </ul>
+
+  <h2>4. Dịch vụ bản đồ, tìm kiếm và tìm đường</h2>
+  <p>App kết nối HTTPS tới các dịch vụ sau; như mọi web server, họ cũng thấy địa chỉ IP của bạn.</p>
+  <div class="table-scroll">
+  <table>
+    <tr><th>Dịch vụ</th><th>Dùng trên</th><th>Dữ liệu gửi</th></tr>
+    <tr><td>Server tìm đường OpenStreetMap của FOSSGIS (OSRM, Valhalla) tại <code>openstreetmap.de</code></td><td>Android, iPhone, Apple Watch</td><td>Toạ độ điểm đi, điểm đến, vị trí hiện tại để tính / tính lại tuyến; trên Android thêm các điểm của tuyến để tra giới hạn tốc độ</td></tr>
+    <tr><td>MapTiler</td><td>Android, iPhone</td><td>Yêu cầu ô bản đồ cho vùng đang xem; trên Android thêm nội dung tìm kiếm địa điểm và toạ độ để tra địa chỉ</td></tr>
+    <tr><td>Mapbox Directions API</td><td>iPhone</td><td>Toạ độ điểm đi, điểm đến (và vị trí khi tính lại tuyến) để tính tuyến trên điện thoại</td></tr>
+    <tr><td>Apple MapKit</td><td>iPhone, Apple Watch</td><td>Nội dung tìm kiếm và toạ độ để tìm địa điểm, tra địa chỉ; hiển thị bản đồ trên Apple Watch</td></tr>
+  </table>
+  </div>
+  <p>Các dịch vụ này xử lý dữ liệu theo chính sách riêng của họ; chúng tôi không nhận hay lưu các yêu cầu này.</p>
+
+  <h2>5. Thống kê sử dụng và báo cáo crash (chỉ Android)</h2>
+  <p>App Android dùng Google Firebase: <strong>Analytics</strong> (sự kiện sử dụng ẩn danh như các bước cài đặt, hãng đồng hồ đã chọn, bắt đầu/kết thúc dẫn đường,
+  số lần gửi thành công và mã lỗi), <strong>Crashlytics</strong> (stack trace khi crash), <strong>Performance Monitoring</strong>, <strong>Remote Config</strong> (bật/tắt tính năng)
+  và <strong>Cloud Messaging</strong> (mã nhận thông báo đẩy). Firebase thêm mã cài đặt ngẫu nhiên, đời máy, phiên bản Android và app, quốc gia suy ra từ IP.
+  Sự kiện của chúng tôi <strong>không bao giờ</strong> chứa tên đường, địa chỉ, địa danh, toạ độ, nội dung tìm kiếm, tên đồng hồ hay địa chỉ Bluetooth.
+  App iPhone và Apple Watch không có SDK thống kê hay báo cáo crash.</p>
+
+  <h2>6. Quảng cáo (chỉ Android)</h2>
+  <p>Bản Android miễn phí có thể hiển thị quảng cáo Google AdMob. AdMob có thể xử lý mã quảng cáo, địa chỉ IP (ước lượng vị trí gần đúng), thông tin thiết bị và
+  tương tác với quảng cáo. Bạn có thể đặt lại hoặc xoá mã quảng cáo trong cài đặt Android. App iPhone và Apple Watch không có quảng cáo và không dùng mã quảng cáo (IDFA).</p>
+
+  <h2>7. Mua hàng và mã quà tặng</h2>
+  <p>Tính năng trả phí được bán qua Google Play Billing hoặc App Store; chúng tôi không thấy thông tin thẻ. Khi bạn đổi mã quà tặng, app ghi trạng thái mã,
+  thời điểm đổi và một mã thiết bị (Android ID trên Android, identifier-for-vendor của app trên iPhone) vào cơ sở dữ liệu Google Cloud Firestore để mã không bị dùng lại trên máy khác.</p>
+
+  <h2>8. Dữ liệu trên thiết bị</h2>
+  <p>Cài đặt, đồng hồ đã chọn, điểm đến gần đây và bộ nhớ đệm dẫn đường nằm trong bộ nhớ riêng của app; gỡ app hoặc xoá dữ liệu app sẽ xoá chúng.</p>
+
+  <h2>9. Chia sẻ và theo dõi</h2>
+  <p>Chúng tôi không bán dữ liệu cá nhân và không chia sẻ cho mục đích nào khác ngoài các mục trên. App iPhone và Apple Watch không theo dõi bạn qua app hay website của công ty khác.</p>
+
+  <h2>10. Quyền của bạn</h2>
+  <p>Tắt quyền vị trí hoặc quyền truy cập thông báo trong cài đặt hệ thống (dẫn đường sẽ ngừng hoạt động); đặt lại mã quảng cáo trong cài đặt Android; xoá dữ liệu bằng cách
+  xoá dữ liệu app hoặc gỡ app; yêu cầu truy cập hoặc xoá dữ liệu chúng tôi giữ qua <a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a>.</p>
+
+  <h2>11. Trẻ em</h2>
+  <p>WearMap không dành cho trẻ dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+  <h2>12. Thay đổi</h2>
+  <p>Khi app thay đổi cách xử lý dữ liệu, chúng tôi sẽ cập nhật trang này và ngày cập nhật ở đầu trang. Bản tiếng Anh là bản chính.</p>
+
+  <p class="meta" style="margin-top:32px">WearMap là app độc lập, không liên kết, không được hãng bản đồ, dẫn đường hay đồng hồ nào nhắc tới trong app bảo trợ hoặc tài trợ.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">WearMap</strong> · by Khang Tran<br><a href="mailto:tntkhang@gmail.com">tntkhang@gmail.com</a></div>
+    <div class="links"><a href="#en">English</a><a href="#vi">Tiếng Việt</a></div>
+  </div>
+</footer>
+</body>
+</html>
